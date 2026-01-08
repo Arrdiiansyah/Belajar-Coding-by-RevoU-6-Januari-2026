@@ -3,10 +3,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Test RevoU Bootcamp</title>
+    <title>Test RevoU Bootcamp </title>
+     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 </head>
 <body>
-    <p style="color: red;">Hello World!!</p>
+    <p class="text-3xl pb-4 text-blue-500 font-bold pl-50 pt-3 bg-orange-100">Hello World!!</p>
     <hr/>
     <p>Halo, nama saya <br/>Ardiansyah</p> <!--ini komentar untuk baris-->
     <!-- atau pake cara lain pakai tekan ctrl+/ -->
@@ -29,7 +30,7 @@
          <li>Komputer</li>
      </ul>
      <h1>Urutan Angka</h1>
-     <p>Cara mewnjalankan HTML pakai VsCode</p>
+     <p id="Cara">Cara mewnjalankan HTML pakai VsCode</p>
      <!-- orderlist -->
       <ol type="I">
         <li>Buka VsCodenya</li>
@@ -76,5 +77,43 @@
       
       <h1>Link</h1>
       <p>Ini adalah Link ke <a href="https://www.detik.com/" target="_blank">Detik</a> </p>
+      <p>Ini adalah Link ke <a href="./second.html" target="_blank">Second Html</a></p>
+      <a href="#Cara">Go to Cara </a>
+
+      <h1>From Contact Us</h1>
+      <form>
+        <label>Nama</label>
+        <input type="text" placeholder="Tulis nama anda"/>
+        <br/>
+        <label>Umur</label>
+        <input type="number" min="0" max="120" placeholder="21"/>
+        <br/>
+        <label>Password</label>
+        <input type="password" min="8" max="150" placeholder="********">
+        <br/>
+        <label>Jenis Kelamin</label>
+        <input type="radio" value="male" name="jenis-kelamin">Laki-laki
+        <input type="radio" value="female" name="jenis-kelamin"> Perempuan
+        <br/>
+        <label>Olahraga Favorite</label>
+        <select>
+            <option value="futsal">Futsal</option>
+            <option value="basket">Basket</option>
+            <option value="lari">Lari</option>
+            <option value="berenang">Berenang</option>
+            <option value="lainnya">Lainnya</option>
+        </select>
+        <br/>
+        <label>Comment</label>
+        <br/>
+        <textarea rows="4" cols="30" placeholder="Tulis komentar anda disini..."></textarea>
+        <br/>
+        <input type="checkbox"/> Saya setuju dengan syarat dan ketentuan yang berlaku
+        <input type="submit" value="Kirim"/>
+        <button type="submit">Send</button>
+
+      </form>
+
+
     </body>
 </html>
